@@ -1,0 +1,9 @@
+id: s1_normal_maha
+name: S1 Normal Maha
+description: Normal NE-monsoon season; baseline negotiation with few rounds.
+season: MAHA
+year: 2026
+cascade: config/cascades/demo_cascade.yaml
+crops: config/crops.yaml
+climate: config/climate/dry_zone_placeholder.yaml
+rain_scale: 1.0

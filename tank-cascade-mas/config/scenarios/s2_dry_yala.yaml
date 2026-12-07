@@ -1,0 +1,10 @@
+id: s2_dry_yala
+name: S2 Dry Yala
+description: Scarcity season — crop switching, bethma, transfers and equity.
+season: YALA
+year: 2027
+cascade: config/cascades/demo_cascade.yaml
+crops: config/crops.yaml
+climate: config/climate/dry_zone_placeholder.yaml
+rain_scale: 0.6
+outlook_override: BELOW

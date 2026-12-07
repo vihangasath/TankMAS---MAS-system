@@ -1,0 +1,18 @@
+climate:
+  name: Dry-zone placeholder (Anuradhapura-like)
+  pan_coeff: 0.75
+  gamma_shape: 0.8
+  # month: rain_mean_mm, wet_day_prob, et0_mm_day, epan_mm_day
+  months:
+    1:  {rain_mm: 90,  wet_prob: 0.25, et0: 4.2, epan: 4.8}
+    2:  {rain_mm: 50,  wet_prob: 0.15, et0: 4.8, epan: 5.5}
+    3:  {rain_mm: 80,  wet_prob: 0.20, et0: 5.3, epan: 6.0}
+    4:  {rain_mm: 190, wet_prob: 0.40, et0: 5.0, epan: 5.6}
+    5:  {rain_mm: 70,  wet_prob: 0.20, et0: 5.2, epan: 6.0}
+    6:  {rain_mm: 15,  wet_prob: 0.07, et0: 5.6, epan: 6.5}
+    7:  {rain_mm: 25,  wet_prob: 0.08, et0: 5.6, epan: 6.5}
+    8:  {rain_mm: 35,  wet_prob: 0.10, et0: 5.8, epan: 6.6}
+    9:  {rain_mm: 75,  wet_prob: 0.20, et0: 5.3, epan: 6.0}
+    10: {rain_mm: 250, wet_prob: 0.50, et0: 4.3, epan: 4.8}
+    11: {rain_mm: 260, wet_prob: 0.55, et0: 3.6, epan: 4.0}
+    12: {rain_mm: 220, wet_prob: 0.45, et0: 3.7, epan: 4.1}

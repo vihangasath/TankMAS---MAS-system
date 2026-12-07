@@ -1,0 +1,7 @@
+# Placeholder crop table (docs/02 §2.4) — verify with DOA/HARTI before reporting.
+crops:
+  - {id: paddy_105, name: Paddy (105 d), duration_days: 105, kc_stages: [[30, 1.05], [45, 1.20], [30, 0.90]], land_prep_mm: 150, percolation_mm_day: 3, ky: 1.1,  potential_yield_t_ha: 4.5,  price_rs_kg: 120, cost_rs_ha: 250000}
+  - {id: paddy_90,  name: Paddy (90 d),  duration_days: 90,  kc_stages: [[25, 1.05], [40, 1.20], [25, 0.90]], land_prep_mm: 150, percolation_mm_day: 3, ky: 1.1,  potential_yield_t_ha: 4.0,  price_rs_kg: 120, cost_rs_ha: 230000}
+  - {id: green_gram, name: Green gram,   duration_days: 75,  kc_stages: [[20, 0.40], [35, 1.05], [20, 0.60]], land_prep_mm: 0,   percolation_mm_day: 0, ky: 1.15, potential_yield_t_ha: 1.2,  price_rs_kg: 600, cost_rs_ha: 150000}
+  - {id: cowpea,     name: Cowpea,       duration_days: 75,  kc_stages: [[20, 0.40], [35, 1.05], [20, 0.60]], land_prep_mm: 0,   percolation_mm_day: 0, ky: 1.15, potential_yield_t_ha: 1.3,  price_rs_kg: 450, cost_rs_ha: 140000}
+  - {id: big_onion,  name: Big onion,    duration_days: 110, kc_stages: [[25, 0.70], [55, 1.05], [30, 0.75]], land_prep_mm: 0,   percolation_mm_day: 0, ky: 1.1,  potential_yield_t_ha: 20.0, price_rs_kg: 150, cost_rs_ha: 900000}

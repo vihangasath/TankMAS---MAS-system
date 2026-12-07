@@ -1,0 +1,11 @@
+cascade:
+  id: demo
+  name: Demo Ellangawa (fictional)
+  tanks:
+    - {id: T1, name: Ihala Wewa,  capacity_m3: 120000, dead_storage_m3: 10000, full_area_ha: 8,  catchment_ha: 150, runoff_coeff: 0.25, seepage_mm_day: 2, reserve_m3: 15000, sluice_max_m3_day: 6000,  return_flow_frac: 0.25, link_loss_frac: 0.10, link_lag_days: 1, downstream_id: T3, command_ha: 12, fo: {id: FO1, name: Ihalagama FO, n_farmers: 25, risk_aversion: 0.5, preferred_ofc: green_gram}}
+    - {id: T2, name: Kuda Wewa,   capacity_m3: 80000,  dead_storage_m3: 8000,  full_area_ha: 6,  catchment_ha: 100, runoff_coeff: 0.25, seepage_mm_day: 2, reserve_m3: 10000, sluice_max_m3_day: 4000,  return_flow_frac: 0.25, link_loss_frac: 0.10, link_lag_days: 1, downstream_id: T3, command_ha: 8,  fo: {id: FO2, name: Kudagama FO,  n_farmers: 18, risk_aversion: 0.7, preferred_ofc: cowpea}}
+    - {id: T3, name: Meda Wewa,   capacity_m3: 300000, dead_storage_m3: 25000, full_area_ha: 18, catchment_ha: 250, runoff_coeff: 0.22, seepage_mm_day: 2, reserve_m3: 30000, sluice_max_m3_day: 12000, return_flow_frac: 0.25, link_loss_frac: 0.10, link_lag_days: 1, downstream_id: T4, command_ha: 30, fo: {id: FO3, name: Medagama FO,  n_farmers: 60, risk_aversion: 0.5, preferred_ofc: big_onion, ofc_cap_frac: 0.25}}
+    - {id: T4, name: Pahala Wewa, capacity_m3: 250000, dead_storage_m3: 20000, full_area_ha: 15, catchment_ha: 180, runoff_coeff: 0.22, seepage_mm_day: 2, reserve_m3: 25000, sluice_max_m3_day: 10000, return_flow_frac: 0.25, link_loss_frac: 0.10, link_lag_days: 1, downstream_id: T5, command_ha: 25, fo: {id: FO4, name: Pahalagama FO, n_farmers: 50, risk_aversion: 0.4, preferred_ofc: green_gram}}
+    - {id: T5, name: Maha Wewa,   capacity_m3: 600000, dead_storage_m3: 50000, full_area_ha: 35, catchment_ha: 300, runoff_coeff: 0.20, seepage_mm_day: 2, reserve_m3: 60000, sluice_max_m3_day: 20000, return_flow_frac: 0.25, link_loss_frac: 0.10, link_lag_days: 1, downstream_id: null, command_ha: 60, fo: {id: FO5, name: Mahagama FO, n_farmers: 120, risk_aversion: 0.3, preferred_ofc: cowpea}}
+  initial_storage_frac: {T1: 0.6, T2: 0.5, T3: 0.55, T4: 0.5, T5: 0.45}
+  irrigation_efficiency: 0.65

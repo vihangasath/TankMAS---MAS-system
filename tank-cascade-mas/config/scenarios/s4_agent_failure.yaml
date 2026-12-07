@@ -1,0 +1,12 @@
+id: s4_agent_failure
+name: S4 Agent failure
+description: S2 plus TankAgent T3 crashes on season day 40 and rejoins on day 60.
+season: YALA
+year: 2027
+cascade: config/cascades/demo_cascade.yaml
+crops: config/crops.yaml
+climate: config/climate/dry_zone_placeholder.yaml
+rain_scale: 0.6
+outlook_override: BELOW
+failures:
+  - {agent: "tank:T3", down_day: 40, up_day: 60}

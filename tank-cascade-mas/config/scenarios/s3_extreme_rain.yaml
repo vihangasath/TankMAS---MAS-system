@@ -1,0 +1,11 @@
+id: s3_extreme_rain
+name: S3 Extreme rain (Ditwah-like)
+description: 320 mm in 3 days at day 20 of the season — spill wave down the cascade.
+season: MAHA
+year: 2026
+cascade: config/cascades/demo_cascade.yaml
+crops: config/crops.yaml
+climate: config/climate/dry_zone_placeholder.yaml
+rain_scale: 1.0
+extreme_events:
+  - {start_day: 20, days: 3, total_mm: 320}

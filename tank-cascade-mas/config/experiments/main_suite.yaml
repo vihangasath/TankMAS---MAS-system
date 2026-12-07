@@ -1,0 +1,4 @@
+name: main_suite
+scenarios: [s1_normal_maha, s2_dry_yala, s3_extreme_rain, s4_agent_failure, s5_new_tank_joins]
+strategies: [uncoordinated, mas, mas-nocnp, mas-nowarn]
+seeds: 5
