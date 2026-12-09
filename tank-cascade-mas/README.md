@@ -5,6 +5,8 @@ service** and the **Cascade Management Committee** negotiate a seasonal cultivat
 run rotational irrigation, transfer water by contract-net, warn each other of spills and respond to drought (*bethma*).
 Read `CLAUDE.md` and `docs/` for the full design; deviations are in `docs/DECISIONS.md`.
 
+**Demo Video:** [Watch on YouTube](https://youtu.be/4GlR3GRRlkU)
+
 ## Demo in 5 commands
 
 ```bash

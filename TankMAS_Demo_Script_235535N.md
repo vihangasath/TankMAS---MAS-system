@@ -3,7 +3,7 @@
 **Solution:** TankMAS — Tank-Cascade Water-Sharing Multi-Agent System  
 **Voiceover Audio:** [TankMAS_Demo_Audio_235535N.mp3](file:///Users/vihangasathsara/Desktop/MAS%20project/TankMAS_Demo_Audio_235535N.mp3) (`3m 42s` / `221.63s`, Neural TTS)  
 **Architecture Diagram:** [TankMAS_Architecture_Diagram_235535N.png](file:///Users/vihangasathsara/Desktop/MAS%20project/TankMAS_Architecture_Diagram_235535N.png)  
-**Final Video:** [TankMAS_Demo_Video_235535N.mp4](file:///Users/vihangasathsara/Desktop/MAS%20project/TankMAS_Demo_Video_235535N.mp4)
+**Final Video (YouTube):** [https://youtu.be/4GlR3GRRlkU](https://youtu.be/4GlR3GRRlkU) ([TankMAS_Demo_Video_235535N.mp4](TankMAS_Demo_Video_235535N.mp4))
 
 *(Voiceover contains only the solution name **TankMAS**, the **problem statement**, and the **solution**.)*
 
